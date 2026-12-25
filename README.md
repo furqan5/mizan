@@ -54,6 +54,11 @@ saturation indices within tolerance across 4 waters, 1–8 cycles and 25–55 °
 The registered criterion **fails**: calcite agrees at 89.1 % against a 90 %
 bar, worst −0.10 log units at 45–55 °C.
 
+Condenser-water reset (`scripts/reset_direction.py`, `docs/reset_direction.md`;
+post hoc, not pre-registered): on the two effluents studied, one with assumed
+silica, each kelvin of colder basin water lowers a silica-bound ceiling by 2.1 %
+and raises a calcite-bound one by 1.7 %.
+
 ## Layout
 
 ```

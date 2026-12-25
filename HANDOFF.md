@@ -1,6 +1,26 @@
 # Session handoff — Furqan / Mizan
 
-> **CURRENT AS OF 25 NOVEMBER 2026.** Branch `main`, committed, pushed and
+> **CURRENT AS OF 23 DECEMBER 2026.** This is the v1.3.0 state of `main`. The pass
+> adds one post hoc analysis and changes no engine code, gate, threshold or stored result.
+>
+> **State:** `python -m pytest -p no:cacheprovider -o addopts="" -q tests review_tests`
+> gives **682 passed, 4 xfailed** · `python src/audit.py` gives **AUDIT PASSED** · register
+> unchanged at **78 found / 65 fixed / 13 open**.
+>
+> **1. Condenser-water reset against the scaling ceiling** (`scripts/reset_direction.py`,
+> about a minute; `results/reset_direction.json`; `docs/reset_direction.md`). Not
+> pre-registered. On the two effluents studied, a silica ceiling falls by 2.1 % and a calcite
+> ceiling rises by 1.7 % per kelvin of colder basin. A fixed Langelier index can therefore cross the silica ceiling, at a
+> temperature that depends on the index value and the makeup silica. The file also stores the
+> margin under three solubility laws, the calcite slope under the known PHREEQC drift, and the
+> split of the makeup change into evaporation and cycles.
+>
+> **2. `CITATION.cff` repaired.** `cff-version` is the version of the file format and had been
+> raised to 1.2.1 together with the software version on 25 November. It is 1.2.0 again.
+>
+> ---
+>
+> **AS OF 25 NOVEMBER 2026** — superseded by the block above and kept as the record of that pass. Branch `main`, committed, pushed and
 > released as **v1.2.0** and then **v1.2.1** at Furqan's request (JWPE submission).
 > This pass re-ran the plant-scale studies the JWPE paper quotes on the site-pressure
 > fill law, then again with the daily silica margin enforced (defect 80).

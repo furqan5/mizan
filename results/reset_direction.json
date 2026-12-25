@@ -1,0 +1,1411 @@
+{
+ "status": "POST HOC, NOT PRE-REGISTERED. Scores no gate and changes no verdict.",
+ "engine": "v1.2.1, unchanged",
+ "assumptions": {
+  "skin_minus_basin_K": 13.295628143747994,
+  "skin_minus_basin_range_K": [
+   13.272065099606348,
+   13.332125909644738
+  ],
+  "return_minus_basin_K": 5.8,
+  "return_minus_basin_mean_of_conditions_K": 5.841700178985281,
+  "daily_half_swing_K": 5.0,
+  "makeup_silica_mg_L": {
+   "Dhahran (assumed)": 26.8,
+   "Riyadh (measured)": 8.0
+  },
+  "limits": "inhibited programme, SI_calcite <= 2.0; calcium phosphate reported, not imposed"
+ },
+ "T_basin_C": [
+  15,
+  18,
+  20,
+  22,
+  24,
+  26,
+  28,
+  30,
+  32,
+  34
+ ],
+ "ceiling": {
+  "Dhahran pH 7.5": {
+   "cycles": [
+    3.1713772681837424,
+    3.390490539810389,
+    3.5423571337088955,
+    3.698792044993716,
+    3.85985212821291,
+    4.025592967371532,
+    4.196068840486888,
+    4.3713326924153915,
+    4.551436116125512,
+    4.736429341838001
+   ],
+   "binding": [
+    "SI_silica_am",
+    "SI_silica_am",
+    "SI_silica_am",
+    "SI_silica_am",
+    "SI_silica_am",
+    "SI_silica_am",
+    "SI_silica_am",
+    "SI_silica_am",
+    "SI_silica_am",
+    "SI_silica_am"
+   ],
+   "per_K_colder_pct_20_to_32C": -2.088753754489292
+  },
+  "Dhahran pH 7.8": {
+   "cycles": [
+    3.1713772681837424,
+    3.390490539810389,
+    3.5423571337088955,
+    3.698792044993716,
+    3.85985212821291,
+    4.025592967371532,
+    4.196068840486888,
+    4.3713326924153915,
+    4.551436116125512,
+    4.736429341838001
+   ],
+   "binding": [
+    "SI_silica_am",
+    "SI_silica_am",
+    "SI_silica_am",
+    "SI_silica_am",
+    "SI_silica_am",
+    "SI_silica_am",
+    "SI_silica_am",
+    "SI_silica_am",
+    "SI_silica_am",
+    "SI_silica_am"
+   ],
+   "per_K_colder_pct_20_to_32C": -2.088753754489292
+  },
+  "Dhahran pH 8.0": {
+   "cycles": [
+    3.1713772681837424,
+    3.390490539810389,
+    3.5423571337088955,
+    3.698792044993716,
+    3.85985212821291,
+    4.025605164488142,
+    4.1960966367348895,
+    4.371364926234918,
+    4.551483129177886,
+    4.736491741100191
+   ],
+   "binding": [
+    "SI_silica_am",
+    "SI_silica_am",
+    "SI_silica_am",
+    "SI_silica_am",
+    "SI_silica_am",
+    "SI_silica_am",
+    "SI_silica_am",
+    "SI_silica_am",
+    "SI_silica_am",
+    "SI_silica_am"
+   ],
+   "per_K_colder_pct_20_to_32C": -2.0888398313676872
+  },
+  "Dhahran pH 8.25": {
+   "cycles": [
+    3.171356197148039,
+    3.3905178055727796,
+    3.5423975099300105,
+    3.698845303694688,
+    3.8599174834302827,
+    4.02566916378321,
+    4.196166420211034,
+    4.371216042203645,
+    4.551546735335847,
+    4.736517061508509
+   ],
+   "binding": [
+    "SI_silica_am",
+    "SI_silica_am",
+    "SI_silica_am",
+    "SI_silica_am",
+    "SI_silica_am",
+    "SI_silica_am",
+    "SI_silica_am",
+    "SI_silica_am",
+    "SI_silica_am",
+    "SI_silica_am"
+   ],
+   "per_K_colder_pct_20_to_32C": -2.0888613035740273
+  },
+  "Riyadh pH 7.5": {
+   "cycles": [
+    10.623436768103169,
+    11.3583378236763,
+    11.867214673867531,
+    12.39115515995504,
+    12.930804136661887,
+    13.486044766740237,
+    14.057135966617633,
+    14.444189921622122,
+    13.971185176799482,
+    13.515687356954594
+   ],
+   "binding": [
+    "SI_silica_am",
+    "SI_silica_am",
+    "SI_silica_am",
+    "SI_silica_am",
+    "SI_silica_am",
+    "SI_silica_am",
+    "SI_silica_am",
+    "SI_calcite",
+    "SI_calcite",
+    "SI_calcite"
+   ],
+   "per_K_colder_pct_20_to_32C": -1.360145653704591
+  },
+  "Riyadh pH 7.8": {
+   "cycles": [
+    10.623599968461246,
+    11.279904086559254,
+    10.884862271361866,
+    10.507165862301909,
+    10.145639950849112,
+    9.799732167047134,
+    9.467589324747976,
+    9.148938575374869,
+    8.842855686146592,
+    8.548608288844402
+   ],
+   "binding": [
+    "SI_silica_am",
+    "SI_calcite",
+    "SI_calcite",
+    "SI_calcite",
+    "SI_calcite",
+    "SI_calcite",
+    "SI_calcite",
+    "SI_calcite",
+    "SI_calcite",
+    "SI_calcite"
+   ],
+   "per_K_colder_pct_20_to_32C": 1.7313597969741872
+  },
+  "Riyadh pH 8.0": {
+   "cycles": [
+    8.808983189268153,
+    8.340687963276423,
+    8.046365281993161,
+    7.764981835069929,
+    7.496267899872048,
+    7.238884939822197,
+    6.992264436244071,
+    6.755731229355301,
+    6.528664485368839,
+    6.3104929667604335
+   ],
+   "binding": [
+    "SI_calcite",
+    "SI_calcite",
+    "SI_calcite",
+    "SI_calcite",
+    "SI_calcite",
+    "SI_calcite",
+    "SI_calcite",
+    "SI_calcite",
+    "SI_calcite",
+    "SI_calcite"
+   ],
+   "per_K_colder_pct_20_to_32C": 1.7418172431761434
+  },
+  "Riyadh pH 8.25": {
+   "cycles": [
+    6.057301222170719,
+    5.735622774506992,
+    5.533623899488017,
+    5.340763986554625,
+    5.156461820225751,
+    4.980165265370318,
+    4.811809566446314,
+    4.649912214683124,
+    4.494530863263265,
+    4.345259836686843
+   ],
+   "binding": [
+    "SI_calcite",
+    "SI_calcite",
+    "SI_calcite",
+    "SI_calcite",
+    "SI_calcite",
+    "SI_calcite",
+    "SI_calcite",
+    "SI_calcite",
+    "SI_calcite",
+    "SI_calcite"
+   ],
+   "per_K_colder_pct_20_to_32C": 1.733180194731573
+  }
+ },
+ "crossover_makeup_silica": {
+  "Dhahran pH 7.5": [
+   {
+    "T_basin_C": 15,
+    "silica_mg_L": 5.508823583219829,
+    "ceiling_without_silica": 15.427504071203122,
+    "binding_without_silica": "SI_gypsum"
+   },
+   {
+    "T_basin_C": 18,
+    "silica_mg_L": 5.797974443389752,
+    "ceiling_without_silica": 15.672140314138648,
+    "binding_without_silica": "SI_gypsum"
+   },
+   {
+    "T_basin_C": 20,
+    "silica_mg_L": 5.999842644229926,
+    "ceiling_without_silica": 15.823239831643479,
+    "binding_without_silica": "SI_gypsum"
+   },
+   {
+    "T_basin_C": 22,
+    "silica_mg_L": 6.2093313978490245,
+    "ceiling_without_silica": 15.96462563416675,
+    "binding_without_silica": "SI_gypsum"
+   },
+   {
+    "T_basin_C": 24,
+    "silica_mg_L": 6.4267448717661555,
+    "ceiling_without_silica": 16.09621844291358,
+    "binding_without_silica": "SI_gypsum"
+   },
+   {
+    "T_basin_C": 26,
+    "silica_mg_L": 6.652401658941103,
+    "ceiling_without_silica": 16.217954067580386,
+    "binding_without_silica": "SI_gypsum"
+   },
+   {
+    "T_basin_C": 28,
+    "silica_mg_L": 6.914842232539279,
+    "ceiling_without_silica": 16.26317140532691,
+    "binding_without_silica": "davies_range"
+   },
+   {
+    "T_basin_C": 30,
+    "silica_mg_L": 7.259937778382846,
+    "ceiling_without_silica": 16.137116667955606,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 32,
+    "silica_mg_L": 7.796789456624984,
+    "ceiling_without_silica": 15.645070356807095,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 34,
+    "silica_mg_L": 8.367940154376042,
+    "ceiling_without_silica": 15.169704534567089,
+    "binding_without_silica": "SI_calcite"
+   }
+  ],
+  "Dhahran pH 7.8": [
+   {
+    "T_basin_C": 15,
+    "silica_mg_L": 6.272936082695853,
+    "ceiling_without_silica": 13.548264662237647,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 18,
+    "silica_mg_L": 7.06004652412205,
+    "ceiling_without_silica": 12.870548190317177,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 20,
+    "silica_mg_L": 7.630219206392394,
+    "ceiling_without_silica": 12.442230890593086,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 22,
+    "silica_mg_L": 8.239272855899507,
+    "ceiling_without_silica": 12.031359191382757,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 24,
+    "silica_mg_L": 8.88952428859635,
+    "ceiling_without_silica": 11.63687571735706,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 26,
+    "silica_mg_L": 9.583470876319554,
+    "ceiling_without_silica": 11.257752638492487,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 28,
+    "silica_mg_L": 10.323436070515033,
+    "ceiling_without_silica": 10.893394767055426,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 30,
+    "silica_mg_L": 11.112546989832847,
+    "ceiling_without_silica": 10.542539261165782,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 32,
+    "silica_mg_L": 11.95349943254662,
+    "ceiling_without_silica": 10.204653481973876,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 34,
+    "silica_mg_L": 12.849393759871825,
+    "ceiling_without_silica": 9.879001459294567,
+    "binding_without_silica": "SI_calcite"
+   }
+  ],
+  "Dhahran pH 8.0": [
+   {
+    "T_basin_C": 15,
+    "silica_mg_L": 8.331525391620806,
+    "ceiling_without_silica": 10.200700863630246,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 18,
+    "silica_mg_L": 9.391206693397402,
+    "ceiling_without_silica": 9.675718145835189,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 20,
+    "silica_mg_L": 10.159445447989519,
+    "ceiling_without_silica": 9.344697955985328,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 22,
+    "silica_mg_L": 10.980698599422999,
+    "ceiling_without_silica": 9.027627004564714,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 24,
+    "silica_mg_L": 11.85814412427991,
+    "ceiling_without_silica": 8.723649185627053,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 26,
+    "silica_mg_L": 12.795143155343027,
+    "ceiling_without_silica": 8.431976354930432,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 28,
+    "silica_mg_L": 13.795327495731371,
+    "ceiling_without_silica": 8.151837243688261,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 30,
+    "silica_mg_L": 14.862378188222989,
+    "ceiling_without_silica": 7.882618881592994,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 32,
+    "silica_mg_L": 16.000336638448132,
+    "ceiling_without_silica": 7.623672074060846,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 34,
+    "silica_mg_L": 17.21344558157576,
+    "ceiling_without_silica": 7.374420135890305,
+    "binding_without_silica": "SI_calcite"
+   }
+  ],
+  "Dhahran pH 8.25": [
+   {
+    "T_basin_C": 15,
+    "silica_mg_L": 11.958209140404964,
+    "ceiling_without_silica": 7.107033942942529,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 18,
+    "silica_mg_L": 13.496470567866458,
+    "ceiling_without_silica": 6.732624544889328,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 20,
+    "silica_mg_L": 14.61246783202661,
+    "ceiling_without_silica": 6.496982590695309,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 22,
+    "silica_mg_L": 15.805944219552545,
+    "ceiling_without_silica": 6.2716690523625855,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 24,
+    "silica_mg_L": 17.08154776173517,
+    "ceiling_without_silica": 6.05602552975647,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 26,
+    "silica_mg_L": 18.4442005910529,
+    "ceiling_without_silica": 5.849445413000872,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 28,
+    "silica_mg_L": 19.89911706437447,
+    "ceiling_without_silica": 5.6513695610099575,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 30,
+    "silica_mg_L": 21.45197728400413,
+    "ceiling_without_silica": 5.461243100384026,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 32,
+    "silica_mg_L": 23.10839591621614,
+    "ceiling_without_silica": 5.278658027514155,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 34,
+    "silica_mg_L": 24.874687762603237,
+    "ceiling_without_silica": 5.1031466572081134,
+    "binding_without_silica": "SI_calcite"
+   }
+  ],
+  "Riyadh pH 7.5": [
+   {
+    "T_basin_C": 15,
+    "silica_mg_L": 5.445335760027774,
+    "ceiling_without_silica": 15.607375192825613,
+    "binding_without_silica": "SI_gypsum"
+   },
+   {
+    "T_basin_C": 18,
+    "silica_mg_L": 5.740144108816491,
+    "ceiling_without_silica": 15.83003271207578,
+    "binding_without_silica": "SI_gypsum"
+   },
+   {
+    "T_basin_C": 20,
+    "silica_mg_L": 5.946542219990374,
+    "ceiling_without_silica": 15.965067698102677,
+    "binding_without_silica": "SI_gypsum"
+   },
+   {
+    "T_basin_C": 22,
+    "silica_mg_L": 6.161237647576431,
+    "ceiling_without_silica": 16.08924324549149,
+    "binding_without_silica": "SI_gypsum"
+   },
+   {
+    "T_basin_C": 24,
+    "silica_mg_L": 6.472964884085242,
+    "ceiling_without_silica": 15.981283876135485,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 26,
+    "silica_mg_L": 6.983873691746519,
+    "ceiling_without_silica": 15.448209590517633,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 28,
+    "silica_mg_L": 7.52911398784522,
+    "ceiling_without_silica": 14.936321146170373,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 30,
+    "silica_mg_L": 8.11073837773649,
+    "ceiling_without_silica": 14.444364677505154,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 32,
+    "silica_mg_L": 8.730929499690095,
+    "ceiling_without_silica": 13.971172211439729,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 34,
+    "silica_mg_L": 9.392003007244739,
+    "ceiling_without_silica": 13.515666424606849,
+    "binding_without_silica": "SI_calcite"
+   }
+  ],
+  "Riyadh pH 7.8": [
+   {
+    "T_basin_C": 15,
+    "silica_mg_L": 7.13737678284603,
+    "ceiling_without_silica": 11.907371691784912,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 18,
+    "silica_mg_L": 8.055519870974889,
+    "ceiling_without_silica": 11.280050259946453,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 20,
+    "silica_mg_L": 8.72186449516908,
+    "ceiling_without_silica": 10.884937408091627,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 22,
+    "silica_mg_L": 9.434360723734482,
+    "ceiling_without_silica": 10.507299233932374,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 24,
+    "silica_mg_L": 10.195898352247031,
+    "ceiling_without_silica": 10.145872953904506,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 26,
+    "silica_mg_L": 11.009428660675853,
+    "ceiling_without_silica": 9.799631558462657,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 28,
+    "silica_mg_L": 11.878079556347327,
+    "ceiling_without_silica": 9.467630178355352,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 30,
+    "silica_mg_L": 12.8051611935108,
+    "ceiling_without_silica": 9.149003371486813,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 32,
+    "silica_mg_L": 13.794368316742403,
+    "ceiling_without_silica": 8.842834757287097,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 34,
+    "silica_mg_L": 14.849181215102247,
+    "ceiling_without_silica": 8.548564251860684,
+    "binding_without_silica": "SI_calcite"
+   }
+  ],
+  "Riyadh pH 8.0": [
+   {
+    "T_basin_C": 15,
+    "silica_mg_L": 9.647815894349543,
+    "ceiling_without_silica": 8.808978030710394,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 18,
+    "silica_mg_L": 10.89440893115569,
+    "ceiling_without_silica": 8.340669933431156,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 20,
+    "silica_mg_L": 11.798796468587726,
+    "ceiling_without_silica": 8.046324840378887,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 22,
+    "silica_mg_L": 12.765970933846194,
+    "ceiling_without_silica": 7.765147807309845,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 24,
+    "silica_mg_L": 13.799705996150882,
+    "ceiling_without_silica": 7.496267627852122,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 26,
+    "silica_mg_L": 14.9040013786519,
+    "ceiling_without_silica": 7.238884498383017,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 28,
+    "silica_mg_L": 16.083098112006084,
+    "ceiling_without_silica": 6.992263784340778,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 30,
+    "silica_mg_L": 17.34149474356868,
+    "ceiling_without_silica": 6.755730383351797,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 32,
+    "silica_mg_L": 18.683964547608518,
+    "ceiling_without_silica": 6.528663619291806,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 34,
+    "silica_mg_L": 20.115573784764887,
+    "ceiling_without_silica": 6.310492609510614,
+    "binding_without_silica": "SI_calcite"
+   }
+  ],
+  "Riyadh pH 8.25": [
+   {
+    "T_basin_C": 15,
+    "silica_mg_L": 14.030534568047239,
+    "ceiling_without_silica": 6.057317192404892,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 18,
+    "silica_mg_L": 15.842390097757646,
+    "ceiling_without_silica": 5.7356666799573075,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 20,
+    "silica_mg_L": 17.15612308129722,
+    "ceiling_without_silica": 5.533706459314681,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 22,
+    "silica_mg_L": 18.560404730466644,
+    "ceiling_without_silica": 5.340920774341578,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 24,
+    "silica_mg_L": 20.061486526878575,
+    "ceiling_without_silica": 5.156461820225751,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 26,
+    "silica_mg_L": 21.663607289100664,
+    "ceiling_without_silica": 4.980165265370318,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 28,
+    "silica_mg_L": 23.37109624054246,
+    "ceiling_without_silica": 4.811809566446314,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 30,
+    "silica_mg_L": 25.194983802472944,
+    "ceiling_without_silica": 4.649912214683124,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 32,
+    "silica_mg_L": 27.139944816742187,
+    "ceiling_without_silica": 4.494530863263265,
+    "binding_without_silica": "SI_calcite"
+   },
+   {
+    "T_basin_C": 34,
+    "silica_mg_L": 29.213254091983686,
+    "ceiling_without_silica": 4.345259836686843,
+    "binding_without_silica": "SI_calcite"
+   }
+  ]
+ },
+ "Riyadh_silica_bound_below": {
+  "7.5": {
+   "T_basin_C": 29.6280517578125,
+   "cycles": 14.533828941924867
+  },
+  "7.8": {
+   "T_basin_C": 17.82611083984375,
+   "cycles": 11.314791301787704
+  },
+  "8.0": null,
+  "8.25": null
+ },
+ "closed_form_Dhahran": [
+  {
+   "T_basin_C": 15,
+   "cycles": 3.171171576778496,
+   "makeup_per_K_colder_pct": 1.0378264284645096
+  },
+  {
+   "T_basin_C": 20,
+   "cycles": 3.542423474319855,
+   "makeup_per_K_colder_pct": 0.8557893247021523
+  },
+  {
+   "T_basin_C": 25,
+   "cycles": 3.9422219603734217,
+   "makeup_per_K_colder_pct": 0.7144910156200369
+  },
+  {
+   "T_basin_C": 30,
+   "cycles": 4.371435184024716,
+   "makeup_per_K_colder_pct": 0.6027921101775805
+  },
+  {
+   "T_basin_C": 35,
+   "cycles": 4.830882348076609,
+   "makeup_per_K_colder_pct": 0.5131425659084785
+  }
+ ],
+ "fixed_langelier_index_pH7.8": {
+  "cycles": {
+   "Dhahran LSI 1.4": {
+    "20C": 4.439330807648787,
+    "32C": 3.3829506252209174,
+    "per_K_colder_pct": 2.264627928029086
+   },
+   "Dhahran LSI 2.0": {
+    "20C": 9.185897595296852,
+    "32C": 6.999907955659661,
+    "per_K_colder_pct": 2.264770317948941
+   },
+   "Dhahran LSI 2.5": {
+    "20C": 16.837397236395738,
+    "32C": 12.830532771859204,
+    "per_K_colder_pct": 2.264789460153691
+   },
+   "Riyadh LSI 1.4": {
+    "20C": 3.9119995730882815,
+    "32C": 2.9812909283541087,
+    "per_K_colder_pct": 2.264101990792868
+   },
+   "Riyadh LSI 2.0": {
+    "20C": 8.094646304667453,
+    "32C": 6.168405729060638,
+    "per_K_colder_pct": 2.264687327806945
+   },
+   "Riyadh LSI 2.5": {
+    "20C": 14.837306513112901,
+    "32C": 11.30657758203067,
+    "per_K_colder_pct": 2.264667301476615
+   }
+  },
+  "crossing_with_margin_C": {
+   "0.5": "index stays below the silica ceiling, 5-38 C",
+   "1.0": 14.31030065986517,
+   "1.2": 19.628500855254735,
+   "1.4": 25.096579881027864,
+   "1.6": 30.717978341674254,
+   "1.8": 36.49787610881729,
+   "2.0": "index stays above the silica ceiling, 5-38 C"
+  },
+  "crossing_steady_limit_C": {
+   "0.5": "index stays below the silica ceiling, 5-38 C",
+   "1.0": 11.87279456466199,
+   "1.2": 17.217741359859797,
+   "1.4": 22.709933996620528,
+   "1.6": 28.35562881516326,
+   "1.8": 34.15999027125034,
+   "2.0": "index stays above the silica ceiling, 5-38 C"
+  },
+  "crossing_LSI1.4_by_makeup_silica_C": {
+   "15.0": 12.250046349556486,
+   "20.0": 18.512511176828816,
+   "26.8": 25.096579881027864,
+   "40.0": 34.47200310173888
+  }
+ },
+ "silica_law_sensitivity": {
+  "slope_per_K_pct": {
+   "15": {
+    "engine (3.59 kcal/mol)": 2.1757788681950885,
+    "phreeqc.dat 3.9.0 (3.34 kcal/mol)": 2.024262233919494,
+    "Gunnarsson & Arnorsson 2000": 2.1094233145273478
+   },
+   "20": {
+    "engine (3.59 kcal/mol)": 2.102191156646782,
+    "phreeqc.dat 3.9.0 (3.34 kcal/mol)": 1.95579901481846,
+    "Gunnarsson & Arnorsson 2000": 2.040529044047723
+   },
+   "25": {
+    "engine (3.59 kcal/mol)": 2.032274528905198,
+    "phreeqc.dat 3.9.0 (3.34 kcal/mol)": 1.8907512330210707,
+    "Gunnarsson & Arnorsson 2000": 1.9745143282321465
+   },
+   "30": {
+    "engine (3.59 kcal/mol)": 1.9657887977855282,
+    "phreeqc.dat 3.9.0 (3.34 kcal/mol)": 1.828895427466115,
+    "Gunnarsson & Arnorsson 2000": 1.9112004798662596
+   },
+   "35": {
+    "engine (3.59 kcal/mol)": 1.9025131028893583,
+    "phreeqc.dat 3.9.0 (3.34 kcal/mol)": 1.7700261180069177,
+    "Gunnarsson & Arnorsson 2000": 1.850422720854894
+   }
+  },
+  "daily_margin_pct": {
+   "15": {
+    "engine (3.59 kcal/mol)": 11.707089589851316,
+    "phreeqc.dat 3.9.0 (3.34 kcal/mol)": 10.849182897202736,
+    "Gunnarsson & Arnorsson 2000": 11.322045692671612
+   },
+   "20": {
+    "engine (3.59 kcal/mol)": 11.286016168079072,
+    "phreeqc.dat 3.9.0 (3.34 kcal/mol)": 10.460389679452664,
+    "Gunnarsson & Arnorsson 2000": 10.930802097867787
+   },
+   "25": {
+    "engine (3.59 kcal/mol)": 10.887596588058134,
+    "phreeqc.dat 3.9.0 (3.34 kcal/mol)": 10.092419291751597,
+    "Gunnarsson & Arnorsson 2000": 10.557379010075651
+   },
+   "30": {
+    "engine (3.59 kcal/mol)": 10.510213344370944,
+    "phreeqc.dat 3.9.0 (3.34 kcal/mol)": 9.743792628518989,
+    "Gunnarsson & Arnorsson 2000": 10.200579330975712
+   },
+   "35": {
+    "engine (3.59 kcal/mol)": 10.152392364092378,
+    "phreeqc.dat 3.9.0 (3.34 kcal/mol)": 9.413161009875704,
+    "Gunnarsson & Arnorsson 2000": 9.85930735503553
+   }
+  },
+  "margin_cost_cycles_Dhahran": {
+   "Dhahran summer peak": 0.46688167783989915,
+   "Dhahran summer humid": 0.480667251985547,
+   "Dhahran shoulder": 0.46813776245536365,
+   "Doha summer humid": 0.4832879328687528,
+   "Gulf winter": 0.46780780320127996
+  }
+ },
+ "calcite_robustness_Riyadh": {
+  "offset_drift_35_to_55C_log_units_per_K": [
+   -0.0012244362948699524,
+   0.001730972463132674
+  ],
+  "n_groups": 32,
+  "by_pH": {
+   "7.8": {
+    "per_K_colder_pct_24_to_32C": 1.7179273225615659,
+    "after_drift_pct": [
+     1.44643031336454,
+     1.9099758958865594
+    ],
+    "by_skin_offset_K": {
+     "8.85": 1.7468848727419939,
+     "13.3": 1.7179016912109095,
+     "18.0": 1.6944238816730333
+    },
+    "binding_at_28C_by_calcite_limit": {
+     "1.0": "SI_calcite",
+     "1.5": "SI_calcite",
+     "2.0": "SI_calcite",
+     "2.5": "SI_silica_am"
+    }
+   },
+   "8.0": {
+    "per_K_colder_pct_24_to_32C": 1.7275360102698682,
+    "after_drift_pct": [
+     1.4548518167446964,
+     1.9204243610096057
+    ],
+    "by_skin_offset_K": {
+     "8.85": 1.7586180888870953,
+     "13.3": 1.7275086911215085,
+     "18.0": 1.7015656502757035
+    },
+    "binding_at_28C_by_calcite_limit": {
+     "1.0": "SI_calcite",
+     "1.5": "SI_calcite",
+     "2.0": "SI_calcite",
+     "2.5": "SI_silica_am"
+    }
+   },
+   "8.25": {
+    "per_K_colder_pct_24_to_32C": 1.7173669579966022,
+    "after_drift_pct": [
+     1.4448311174805373,
+     1.9101503684136758
+    ],
+    "by_skin_offset_K": {
+     "8.85": 1.7509591227748842,
+     "13.3": 1.7173378015898262,
+     "18.0": 1.6910688839612122
+    },
+    "binding_at_28C_by_calcite_limit": {
+     "1.0": "SI_calcite",
+     "1.5": "SI_calcite",
+     "2.0": "SI_calcite",
+     "2.5": "SI_calcite"
+    }
+   }
+  },
+  "skin_5K_hotter": [
+   {
+    "pH": 7.8,
+    "T_basin_C": 22,
+    "cycles": 10.507165862301909,
+    "cycles_skin_5K_hotter": 9.63199831852645,
+    "binding": [
+     "SI_calcite",
+     "SI_calcite"
+    ],
+    "loss_pct": 8.329244586453367
+   },
+   {
+    "pH": 7.8,
+    "T_basin_C": 26,
+    "cycles": 9.799732167047134,
+    "cycles_skin_5K_hotter": 8.994369041942292,
+    "binding": [
+     "SI_calcite",
+     "SI_calcite"
+    ],
+    "loss_pct": 8.218215675454676
+   },
+   {
+    "pH": 7.8,
+    "T_basin_C": 30,
+    "cycles": 9.148938575374869,
+    "cycles_skin_5K_hotter": 8.405692967918334,
+    "binding": [
+     "SI_calcite",
+     "SI_calcite"
+    ],
+    "loss_pct": 8.12384520163948
+   },
+   {
+    "pH": 7.8,
+    "T_basin_C": 34,
+    "cycles": 8.548608288844402,
+    "cycles_skin_5K_hotter": 7.8602781505602115,
+    "binding": [
+     "SI_calcite",
+     "SI_calcite"
+    ],
+    "loss_pct": 8.05195553505984
+   },
+   {
+    "pH": 8.0,
+    "T_basin_C": 22,
+    "cycles": 7.764981835069929,
+    "cycles_skin_5K_hotter": 7.114272961165654,
+    "binding": [
+     "SI_calcite",
+     "SI_calcite"
+    ],
+    "loss_pct": 8.380043736424458
+   },
+   {
+    "pH": 8.0,
+    "T_basin_C": 26,
+    "cycles": 7.238884939822197,
+    "cycles_skin_5K_hotter": 6.6410516714339165,
+    "binding": [
+     "SI_calcite",
+     "SI_calcite"
+    ],
+    "loss_pct": 8.258637529925494
+   },
+   {
+    "pH": 8.0,
+    "T_basin_C": 30,
+    "cycles": 6.755731229355301,
+    "cycles_skin_5K_hotter": 6.204578312283494,
+    "binding": [
+     "SI_calcite",
+     "SI_calcite"
+    ],
+    "loss_pct": 8.15830142378834
+   },
+   {
+    "pH": 8.0,
+    "T_basin_C": 34,
+    "cycles": 6.3104929667604335,
+    "cycles_skin_5K_hotter": 5.800638612699992,
+    "binding": [
+     "SI_calcite",
+     "SI_calcite"
+    ],
+    "loss_pct": 8.079469492257129
+   },
+   {
+    "pH": 8.25,
+    "T_basin_C": 22,
+    "cycles": 5.340763986554625,
+    "cycles_skin_5K_hotter": 4.894838450265701,
+    "binding": [
+     "SI_calcite",
+     "SI_calcite"
+    ],
+    "loss_pct": 8.349470926098611
+   },
+   {
+    "pH": 8.25,
+    "T_basin_C": 26,
+    "cycles": 4.980165265370318,
+    "cycles_skin_5K_hotter": 4.5714332145025685,
+    "binding": [
+     "SI_calcite",
+     "SI_calcite"
+    ],
+    "loss_pct": 8.207198538367322
+   },
+   {
+    "pH": 8.25,
+    "T_basin_C": 30,
+    "cycles": 4.649912214683124,
+    "cycles_skin_5K_hotter": 4.272798162711911,
+    "binding": [
+     "SI_calcite",
+     "SI_calcite"
+    ],
+    "loss_pct": 8.11013271993376
+   },
+   {
+    "pH": 8.25,
+    "T_basin_C": 34,
+    "cycles": 4.345259836686843,
+    "cycles_skin_5K_hotter": 3.996447243053527,
+    "binding": [
+     "SI_calcite",
+     "SI_calcite"
+    ],
+    "loss_pct": 8.027427742946603
+   }
+  ]
+ },
+ "daily_swing": {
+  "hours_over_limit_per_day": 11.833333333333334,
+  "peak_over_limit_pct": 10.5097927813685,
+  "limit_mg_L": [
+   117.1544629318624,
+   142.6117706517954
+  ],
+  "concentration_mg_L": [
+   129.4643101897622,
+   129.46733102244
+  ]
+ },
+ "fixed_silica_rule": {
+  "rule_mg_L": 150.0,
+  "exceeds_solubility_below_C": 37.677964321674345,
+  "solubility_mg_L": {
+   "15": 94.93694911177211,
+   "25": 117.15446293186241,
+   "35": 142.61171042918747
+  },
+  "shortfall_at_15C_pct": 36.708700592151935
+ },
+ "published_tower": {
+  "T_C": [
+   32.22222222222222,
+   23.88888888888889,
+   15.555555555555555
+  ],
+  "patent_mg_L": [
+   213.0,
+   181.0,
+   147.0
+  ],
+  "engine_mg_L": [
+   135.2056996112977,
+   114.52898856959294,
+   96.08924330984983
+  ],
+  "patent_slope_pct_per_K": [
+   1.9535416133231924,
+   2.4967733338450735
+  ],
+  "engine_slope_pct_per_K": [
+   1.991632240529455,
+   2.1066070653527063
+  ],
+  "circulating_silica_mg_L": 198.00000000000003,
+  "ratio_to_engine_solubility_at_75F": 1.728819947446636
+ },
+ "stored_optimiser": {
+  "note": "Both sides use the same solubility law, so the match is a consistency check, not a validation.",
+  "matches": 26,
+  "of": 26,
+  "cases": [
+   {
+    "run": "annual",
+    "case": "bin 0",
+    "T_basin_C": 18.53212010752844,
+    "margin": true,
+    "cycles": 3.4,
+    "closed_form": 3.430512755769677,
+    "match": true
+   },
+   {
+    "run": "annual",
+    "case": "bin 1",
+    "T_basin_C": 22.62472380704952,
+    "margin": true,
+    "cycles": 3.7,
+    "closed_form": 3.748680001408338,
+    "match": true
+   },
+   {
+    "run": "annual",
+    "case": "bin 2",
+    "T_basin_C": 25.101949420414158,
+    "margin": true,
+    "cycles": 3.9,
+    "closed_form": 3.9506769352598283,
+    "match": true
+   },
+   {
+    "run": "annual",
+    "case": "bin 3",
+    "T_basin_C": 26.279376607816022,
+    "margin": true,
+    "cycles": 4.0,
+    "closed_form": 4.049213192935467,
+    "match": true
+   },
+   {
+    "run": "annual",
+    "case": "bin 4",
+    "T_basin_C": 28.08260319775611,
+    "margin": true,
+    "cycles": 4.2,
+    "closed_form": 4.203310337122716,
+    "match": true
+   },
+   {
+    "run": "annual",
+    "case": "bin 5",
+    "T_basin_C": 30.04845484816172,
+    "margin": true,
+    "cycles": 4.3,
+    "closed_form": 4.375741311503616,
+    "match": true
+   },
+   {
+    "run": "annual",
+    "case": "bin 6",
+    "T_basin_C": 32.14455829214689,
+    "margin": true,
+    "cycles": 4.5,
+    "closed_form": 4.564748559180582,
+    "match": true
+   },
+   {
+    "run": "annual",
+    "case": "bin 7",
+    "T_basin_C": 34.054899171873195,
+    "margin": true,
+    "cycles": 4.7,
+    "closed_form": 4.7416839862151665,
+    "match": true
+   },
+   {
+    "run": "w1",
+    "case": "bin 0",
+    "T_basin_C": 19.6683132422331,
+    "margin": true,
+    "cycles": 3.5,
+    "closed_form": 3.5169213952006726,
+    "match": true
+   },
+   {
+    "run": "w1",
+    "case": "bin 1",
+    "T_basin_C": 22.39045218886217,
+    "margin": true,
+    "cycles": 3.7,
+    "closed_form": 3.729947343776457,
+    "match": true
+   },
+   {
+    "run": "w1",
+    "case": "bin 2",
+    "T_basin_C": 23.35092912141592,
+    "margin": true,
+    "cycles": 3.8,
+    "closed_form": 3.8071534254903794,
+    "match": true
+   },
+   {
+    "run": "w1",
+    "case": "bin 3",
+    "T_basin_C": 26.509571279002202,
+    "margin": true,
+    "cycles": 4.0,
+    "closed_form": 4.068669369555489,
+    "match": true
+   },
+   {
+    "run": "w1",
+    "case": "bin 4",
+    "T_basin_C": 28.35314150122296,
+    "margin": true,
+    "cycles": 4.2,
+    "closed_form": 4.226764444453114,
+    "match": true
+   },
+   {
+    "run": "w1",
+    "case": "bin 5",
+    "T_basin_C": 29.993652135322208,
+    "margin": true,
+    "cycles": 4.3,
+    "closed_form": 4.370871266880459,
+    "match": true
+   },
+   {
+    "run": "w1",
+    "case": "bin 6",
+    "T_basin_C": 29.977779114524573,
+    "margin": true,
+    "cycles": 4.3,
+    "closed_form": 4.36946138890812,
+    "match": true
+   },
+   {
+    "run": "w1",
+    "case": "bin 7",
+    "T_basin_C": 31.093525997219874,
+    "margin": true,
+    "cycles": 4.4,
+    "closed_form": 4.469308108570777,
+    "match": true
+   },
+   {
+    "run": "design conditions, margin",
+    "case": "Dhahran summer peak",
+    "T_basin_C": 32.05439912882076,
+    "margin": true,
+    "cycles": 4.5,
+    "closed_form": 4.556508659261325,
+    "match": true
+   },
+   {
+    "run": "design conditions, margin",
+    "case": "Dhahran summer humid",
+    "T_basin_C": 34.47021562599906,
+    "margin": true,
+    "cycles": 4.7,
+    "closed_form": 4.780745315184343,
+    "match": true
+   },
+   {
+    "run": "design conditions, margin",
+    "case": "Dhahran shoulder",
+    "T_basin_C": 29.374370497608975,
+    "margin": true,
+    "cycles": 4.3,
+    "closed_form": 4.3160909850895255,
+    "match": true
+   },
+   {
+    "run": "design conditions, margin",
+    "case": "Doha summer humid",
+    "T_basin_C": 34.87027439662884,
+    "margin": true,
+    "cycles": 4.8,
+    "closed_form": 4.818573397827947,
+    "match": true
+   },
+   {
+    "run": "design conditions, margin",
+    "case": "Gulf winter",
+    "T_basin_C": 24.53363914750204,
+    "margin": true,
+    "cycles": 3.9,
+    "closed_form": 3.9037010723726318,
+    "match": true
+   },
+   {
+    "run": "design conditions, nomargin",
+    "case": "Dhahran summer peak",
+    "T_basin_C": 32.05821875588815,
+    "margin": false,
+    "cycles": 5.0,
+    "closed_form": 5.028976652224066,
+    "match": true
+   },
+   {
+    "run": "design conditions, nomargin",
+    "case": "Dhahran summer humid",
+    "T_basin_C": 34.47412433788314,
+    "margin": false,
+    "cycles": 5.2,
+    "closed_form": 5.268268663659907,
+    "match": true
+   },
+   {
+    "run": "design conditions, nomargin",
+    "case": "Dhahran shoulder",
+    "T_basin_C": 29.377285791209,
+    "margin": false,
+    "cycles": 4.7,
+    "closed_form": 4.77198656503424,
+    "match": true
+   },
+   {
+    "run": "design conditions, nomargin",
+    "case": "Doha summer humid",
+    "T_basin_C": 34.874204920310504,
+    "margin": false,
+    "cycles": 5.3,
+    "closed_form": 5.308607143790049,
+    "match": true
+   },
+   {
+    "run": "design conditions, nomargin",
+    "case": "Gulf winter",
+    "T_basin_C": 24.53633443024133,
+    "margin": false,
+    "cycles": 4.3,
+    "closed_form": 4.330373247814938,
+    "match": true
+   }
+  ],
+  "makeup_split": {
+   "inside": {
+    "makeup_change_pct": 3.4327114632176636,
+    "from_evaporation_pct": 2.306319363569709,
+    "from_cycles_pct": 1.126392099647965
+   },
+   "outside": {
+    "makeup_change_pct": -5.150293791832549,
+    "from_evaporation_pct": -1.6423173354130904,
+    "from_cycles_pct": -3.5079764564194678
+   },
+   "year": {
+    "makeup_change_pct": -1.0752522918853424,
+    "from_evaporation_pct": 0.23241743852888685,
+    "from_cycles_pct": -1.307669730414235
+   }
+  }
+ }
+}
